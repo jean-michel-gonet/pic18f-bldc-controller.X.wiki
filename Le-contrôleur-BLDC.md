@@ -1,4 +1,3 @@
-# Le contrôleur BLDC
 Ce circuit permet d'alimenter des moteurs BLDC provenant du modélisme, alimentés avec des accumulateurs de 7.4 à 11V. Le circuit est pi Un contrôleur pour des moteurs BLDC provenants du modélisme, alimenté avec 
 
 ## Objectifs fonctionnels
