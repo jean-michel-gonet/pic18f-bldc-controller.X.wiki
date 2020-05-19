@@ -1,5 +1,7 @@
 Ce circuit permet d'alimenter des moteurs BLDC provenant du modélisme, alimentés avec des accumulateurs de 7.4 à 11V. Le circuit est pi Un contrôleur pour des moteurs BLDC provenants du modélisme, alimenté avec 
 
+$Y=F(X)$
+
 ## Objectifs fonctionnels
 * Alimenter et réguler la vitesse d'un moteur BLDC.
 * Capable de fournir un courant de jusqu'à 100A
